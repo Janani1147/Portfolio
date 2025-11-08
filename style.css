@@ -1,0 +1,190 @@
+/* === GLOBAL === */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at 20% 20%, #0b1120 0%, #0f172a 40%, #1e3a8a 100%);
+  background-attachment: fixed;
+  color: #e2e8f0;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* === Hero Gradient Animation === */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradientMove 5s ease infinite;
+}
+
+/* === Section Card === */
+.section-card {
+  background: rgba(17, 24, 39, 0.7);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  border-radius: 1rem;
+  padding: 3rem;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 25px rgba(37, 99, 235, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.section-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 35px rgba(59, 130, 246, 0.4);
+}
+
+/* === Buttons === */
+.btn-glow {
+  display: inline-block;
+  background: linear-gradient(90deg, #2563eb, #06b6d4);
+  color: #fff;
+  padding: 0.6rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: box-shadow 0.3s ease, transform 0.3s ease, background 0.3s ease;
+}
+.btn-glow:hover {
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.6);
+  transform: translateY(-2px);
+  background: linear-gradient(90deg, #60a5fa, #06b6d4);
+}
+
+/* === Skill Cards === */
+.skill-card {
+  padding: 1.5rem;
+  background: rgba(17, 24, 39, 0.6);
+  border-radius: 1rem;
+  font-weight: 600;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 0 15px rgba(37, 99, 235, 0.1);
+}
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(37, 99, 235, 0.3);
+}
+
+/* === Project Card === */
+.project-card {
+  background: rgba(17, 24, 39, 0.65);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  border-radius: 1rem;
+  padding: 2rem;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(96, 165, 250, 0.6);
+  box-shadow: 0 0 30px rgba(37, 99, 235, 0.4);
+}
+.project-card h3 {
+  color: #f1f5f9;
+  font-weight: 600;
+}
+.project-card p {
+  color: #94a3b8;
+}
+.project-link {
+  display: inline-block;
+  margin-top: 0.5rem;
+  color: #60a5fa;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+.project-link:hover {
+  color: #3b82f6;
+  text-decoration: underline;
+}
+.tech-badge {
+  background: #2563eb/20;
+  color: #60a5fa;
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px;
+  font-weight: 500;
+}
+
+/* === Input Fields === */
+.input-field {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(96, 165, 250, 0.3);
+  background: rgba(17, 24, 39, 0.5);
+  color: #e2e8f0;
+  transition: border-color 0.3s ease, backdrop-filter 0.3s ease;
+}
+.input-field:focus {
+  outline: none;
+  border-color: #60a5fa;
+  backdrop-filter: blur(12px);
+}
+
+/* === Footer === */
+footer {
+  background: rgba(17, 24, 39, 0.85);
+  border-top: 1px solid rgba(59, 130, 246, 0.2);
+  color: #94a3b8;
+  padding: 1rem 0;
+  text-align: center;
+}
+
+/* === Section Title Line === */
+.section-title::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 3px;
+  background: linear-gradient(90deg, #2563eb, #06b6d4);
+  border-radius: 2px;
+  margin-top: 0.5rem;
+}
+
+/* Smooth transitions for hover effects */
+*, *::before, *::after {
+  transition: all 0.3s ease;
+}
+.tech-badge {
+  display: inline-block;
+  background: rgba(37, 99, 235, 0.15); /* light blue transparent background */
+  color: #60a5fa;
+  font-weight: 500;
+  padding: 0.25rem 0.6rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem; /* slightly bigger */
+  border: 1px solid rgba(96, 165, 250, 0.3);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.tech-badge:hover {
+  transform: translateY(-2px);
+  background: rgba(37, 99, 235, 0.25);
+}
+
+/* Contact form input & textarea - improved color palette */
+#contactForm input,
+#contactForm textarea {
+  background-color: rgba(15, 23, 42, 0.7) !important; /* elegant dark blue */
+  color: #f1f5f9 !important; /* soft off-white text */
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  backdrop-filter: blur(12px);
+  transition: all 0.3s ease;
+}
+
+/* Keep dark background and text on focus */
+#contactForm input:focus,
+#contactForm textarea:focus {
+  background-color: rgba(15, 23, 42, 0.7) !important;
+  color: #f1f5f9 !important;
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 15px rgba(37, 99, 235, 0.3);
+}
+
+/* Prevent browser autofill from breaking dark theme */
+#contactForm input:-webkit-autofill,
+#contactForm textarea:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px rgba(15, 23, 42, 0.7) inset !important;
+  -webkit-text-fill-color: #f1f5f9 !important;
+}
